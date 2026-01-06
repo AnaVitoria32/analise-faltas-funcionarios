@@ -1,0 +1,21 @@
+Nome Func,data falta,Horas,Motivo Falta,Setor,Observações
+Ana,01/02/2024,8,Doença,Financeiro,Apresentou atestado
+ana,2024-02-01,8,doenca,financeiro,
+ANA,03-02-24,,DOENÇA,FINANCEIRO,falta justificada
+João,04/02/2024,4,Atraso,RH,Chegou atrasado
+joão,2024/02/04,4,atraso,rh,
+JOÃO,,8,Atraso,RH,Falta sem aviso
+Maria,05/02/2024,8,Doença,Tecnologia,Atestado médico
+maria,2024-02-05,oito,doenca,tecnologia,erro no registro
+MARIA,05-02-24,8,DOENÇA,TECNOLOGIA,
+Ana,01/02/2024,8,Doença,Financeiro,Apresentou atestado
+Carlos,06/02/2024,8,Falta,Financeiro,
+carlos,2024-02-06,,falta,FINANCEIRO,sem justificativa
+Paula,07/02/24,4,Atraso,RH,
+paula,07/02/2024,4,atraso,rh,atraso recorrente
+Paula,,4,Atraso,RH,
+Lucas,08/02/2024,8,Doença,Tecnologia,
+lucas,2024/02/08,8,doenca,tecnologia,apresentou atestado
+Lucas,08-02-24,,DOENÇA,TECNOLOGIA,
+Fernanda,09/02/2024,8,Falta,Financeiro,
+fernanda,2024-02-09,8,falta,financeiro,registro duplicado
